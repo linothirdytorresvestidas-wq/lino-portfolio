@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The personal portfolio of Lino T. Vestidas III">
+    <title>LINO T. VESTIDAS III // PORTFOLIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="profile-page">
+
+    <!-- BOOT / LOADING SCREEN (pure CSS, hides itself) -->
+    <div class="boot">
+        <div class="boot-inner">
+            <span class="brand-symbol boot-logo">V</span>
+            <div class="boot-lines">
+                <span>AUTHENTICATING</span>
+                <span>LOADING PROFILE</span>
+                <span>AGENT LOCKED IN</span>
+            </div>
+            <div class="boot-bar"><i></i></div>
+        </div>
+    </div>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div class="scroll-progress"></div>
+
+    <!-- BACKGROUND LAYERS -->
+    <div class="background-grid"></div>
+    <div class="background-glow"></div>
+    <div class="slashes"><span></span><span></span><span></span></div>
+    <div class="embers">
+        <span style="--x:6%;  --s:5px; --d:14s; --dl:-2s"></span>
+        <span style="--x:14%; --s:3px; --d:10s; --dl:-6s"></span>
+        <span style="--x:23%; --s:6px; --d:17s; --dl:-9s"></span>
+        <span style="--x:31%; --s:4px; --d:12s; --dl:-1s"></span>
+        <span style="--x:42%; --s:3px; --d:9s;  --dl:-4s"></span>
+        <span style="--x:51%; --s:6px; --d:16s; --dl:-11s"></span>
+        <span style="--x:60%; --s:4px; --d:13s; --dl:-7s"></span>
+        <span style="--x:68%; --s:5px; --d:11s; --dl:-3s"></span>
+        <span style="--x:77%; --s:3px; --d:15s; --dl:-12s"></span>
+        <span style="--x:85%; --s:6px; --d:18s; --dl:-5s"></span>
+        <span style="--x:92%; --s:4px; --d:10s; --dl:-8s"></span>
+        <span style="--x:97%; --s:3px; --d:14s; --dl:-10s"></span>
+    </div>
+    <div class="scanline"></div>
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <a href="#home" class="brand">
+            <span class="brand-symbol">V</span>
+            <span>LINO<span class="red-text">//</span>PORTFOLIO</span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#skills">SKILLS</a>
+            <a href="#interests">INTERESTS</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+
+        <a href="login.html" class="exit-link">
+            <span class="status-dot"></span>
+            EXIT TERMINAL
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero-section" id="home">
+
+            <div class="hero-watermark">LINO</div>
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    PLAYER PROFILE // 001
+                </div>
+
+                <h1 class="hero-title">
+                    LINO T.<br>
+                    <span class="outline-text">VESTIDAS</span><br>
+                    <span class="hero-third glitch" data-text="III.">III.</span>
+                </h1>
+
+                <!-- rotating role (CSS only) -->
+                <div class="role-line">
+                    <span class="role-label">ROLE //</span>
+                    <span class="role-window">
+                        <span class="role-track">
+                            <span>VIDEO EDITOR</span>
+                            <span>GRAPHIC DESIGNER</span>
+                            <span>WEB DEVELOPER</span>
+                            <span>VIDEOGRAPHER</span>
+                            <span>VIDEO EDITOR</span>
+                        </span>
+                    </span>
+                </div>
+
+                <p class="hero-description">
+                    An aspiring IT professional driven by creativity,
+                    technology, and the desire to turn ideas into
+                    meaningful digital experiences.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#about" class="primary-button">
+                        EXPLORE PROFILE <span>↗</span>
+                    </a>
+
+                    <a href="#contact" class="secondary-button">
+                        CONTACT ME
+                    </a>
+                </div>
+
+                <div class="hero-meta">
+
+                    <div class="meta-item">
+                        <span class="meta-label">CURRENT STATUS</span>
+                        <span class="meta-value">
+                            <span class="status-dot"></span>
+                            ACTIVE
+                        </span>
+                    </div>
+
+                    <div class="meta-item">
+                        <span class="meta-label">LOCATION</span>
+                        <span class="meta-value">BUKIDNON, PH</span>
+                    </div>
+
+                    <div class="meta-item">
+                        <span class="meta-label">CLASSIFICATION</span>
+                        <span class="meta-value">BSIT STUDENT</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PORTRAIT (hover swaps profile.png -> profile-hover.png) -->
+            <div class="hero-visual">
+
+                <div class="visual-top-label">
+                    <span>IDENTITY RECORD</span>
+                    <span>NO. 001</span>
+                </div>
+
+                <div class="portrait-frame" tabindex="0">
+
+                    <div class="portrait-corner portrait-tl"></div>
+                    <div class="portrait-corner portrait-tr"></div>
+                    <div class="portrait-corner portrait-bl"></div>
+                    <div class="portrait-corner portrait-br"></div>
+
+                    <div class="portrait-glow"></div>
+
+                    <div class="portrait-images">
+                        <img class="pic pic-base" src="profile.png" alt="Portrait of Lino T. Vestidas III">
+                        <img class="pic pic-hover" src="profile-hover.png" alt="" aria-hidden="true">
+                    </div>
+
+                    <div class="portrait-slash"></div>
+                    <div class="portrait-overlay"></div>
+                    <div class="portrait-scan"></div>
+
+                    <div class="portrait-label">
+                        <span>SUBJECT 001</span>
+                        <strong>LINO VESTIDAS</strong>
+                    </div>
+
+                    <div class="portrait-hint">HOVER ↗</div>
+
+                </div>
+
+                <div class="visual-bottom-label">
+                    <span>◈ BIOMETRIC PROFILE</span>
+                    <span>VERIFIED ✓</span>
+                </div>
+
+                <div class="orbit-ring"></div>
+                <div class="floating-crosshair">⌖</div>
+                <div class="floating-square"></div>
+
+            </div>
+
+            <div class="hero-side-label">PERSONAL PROFILE // 2026</div>
+
+        </section>
+
+        <!-- ================= STATS STRIP ================= -->
+
+        <section class="stats-strip">
+            <div class="stat">
+                <span class="stat-num count" style="--to:18"></span>
+                <span class="stat-label">YEARS OLD</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num count" style="--to:1"></span>
+                <span class="stat-label">YEAR LEVEL</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num count" style="--to:5"></span>
+                <span class="stat-label">CORE SKILLS</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num count" style="--to:4"></span>
+                <span class="stat-label">INTERESTS</span>
+            </div>
+        </section>
+
+        <!-- ================= TICKER ================= -->
+
+        <div class="ticker">
+            <div class="ticker-track">
+                <div class="ticker-group">
+                    <span>CREATIVITY</span><span class="ticker-symbol">✳</span>
+                    <span>TECHNOLOGY</span><span class="ticker-symbol">✳</span>
+                    <span>DESIGN</span><span class="ticker-symbol">✳</span>
+                    <span>INNOVATION</span><span class="ticker-symbol">✳</span>
+                    <span>CREATIVITY</span><span class="ticker-symbol">✳</span>
+                    <span>TECHNOLOGY</span><span class="ticker-symbol">✳</span>
+                    <span>DESIGN</span><span class="ticker-symbol">✳</span>
+                    <span>INNOVATION</span><span class="ticker-symbol">✳</span>
+                </div>
+                <div class="ticker-group" aria-hidden="true">
+                    <span>CREATIVITY</span><span class="ticker-symbol">✳</span>
+                    <span>TECHNOLOGY</span><span class="ticker-symbol">✳</span>
+                    <span>DESIGN</span><span class="ticker-symbol">✳</span>
+                    <span>INNOVATION</span><span class="ticker-symbol">✳</span>
+                    <span>CREATIVITY</span><span class="ticker-symbol">✳</span>
+                    <span>TECHNOLOGY</span><span class="ticker-symbol">✳</span>
+                    <span>DESIGN</span><span class="ticker-symbol">✳</span>
+                    <span>INNOVATION</span><span class="ticker-symbol">✳</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="content-section" id="about">
+
+            <div class="section-heading reveal">
+                <div>
+                    <span class="section-index">01 / PERSONAL DATA</span>
+                    <h2>ABOUT <span class="red-text">ME.</span></h2>
+                </div>
+
+                <span class="section-symbol">◈</span>
+            </div>
+
+            <div class="about-grid reveal">
+
+                <div class="about-main panel">
+                    <span class="small-label">AGENT BRIEFING</span>
+
+                    <h3>
+                        A mind driven by<br>
+                        <span class="red-text">curiosity.</span>
+                    </h3>
+
+                    <p>
+                        Hello! I'm Lino T. Vestidas III, an 18-year-old
+                        first-year Bachelor of Science in Information
+                        Technology student at Central Mindanao University.
+                    </p>
+
+                    <p>
+                        I am someone who enjoys exploring the intersection
+                        of technology and creativity. From video editing
+                        and graphic design to learning programming and
+                        web development, I constantly seek opportunities
+                        to improve my skills and discover new things.
+                    </p>
+
+                    <p>
+                        My goal is to combine technical knowledge with
+                        creative thinking to build experiences that are
+                        both functional and visually engaging.
+                    </p>
+                </div>
+
+                <div class="about-details">
+
+                    <div class="detail-card panel">
+                        <span class="detail-icon">⌖</span>
+                        <span class="small-label">FULL NAME</span>
+                        <strong>Lino T. Vestidas III</strong>
+                    </div>
+
+                    <div class="detail-card panel">
+                        <span class="detail-icon">◷</span>
+                        <span class="small-label">AGE</span>
+                        <strong>18 Years Old</strong>
+                    </div>
+
+                    <div class="detail-card panel">
+                        <span class="detail-icon">◎</span>
+                        <span class="small-label">LOCATION</span>
+                        <strong>Bukidnon, Philippines</strong>
+                    </div>
+
+                    <div class="detail-card panel">
+                        <span class="detail-icon">⌘</span>
+                        <span class="small-label">FIELD OF STUDY</span>
+                        <strong>Information Technology</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= EDUCATION ================= -->
+
+        <section class="content-section education-section">
+
+            <div class="section-heading reveal">
+                <div>
+                    <span class="section-index">02 / ACADEMIC RECORD</span>
+                    <h2>EDUCA<span class="red-text">TION.</span></h2>
+                </div>
+
+                <span class="section-symbol">▤</span>
+            </div>
+
+            <div class="education-card panel reveal">
+
+                <div class="education-marker">
+                    <span></span>
+                </div>
+
+                <div class="education-content">
+                    <span class="small-label">CURRENT EDUCATION</span>
+
+                    <h3>CENTRAL MINDANAO UNIVERSITY</h3>
+
+                    <p>
+                        Bachelor of Science in Information Technology
+                    </p>
+
+                    <span class="education-location">
+                        College of Information Sciences and Computing
+                    </span>
+
+                    <div class="progress-segments" aria-hidden="true">
+                        <i class="on"></i><i></i><i></i><i></i>
+                    </div>
+                </div>
+
+                <div class="education-year">
+                    <span>ACADEMIC STATUS</span>
+                    <strong>1ST YEAR</strong>
+                    <span class="education-active">CURRENTLY ENROLLED</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+
+        <section class="content-section" id="skills">
+
+            <div class="section-heading reveal">
+                <div>
+                    <span class="section-index">03 / CAPABILITY DATABASE</span>
+                    <h2>MY <span class="red-text">SKILLS.</span></h2>
+                </div>
+
+                <span class="section-symbol">⌘</span>
+            </div>
+
+            <p class="section-description reveal">
+                A collection of creative and technical abilities that
+                I continue to develop through practice and experience.
+            </p>
+
+            <div class="skills-grid">
+
+                <article class="skill-card panel reveal">
+                    <div class="skill-card-top">
+                        <span class="skill-key">C</span>
+                        <span class="skill-number">01</span>
+                        <span class="skill-icon">◫</span>
+                    </div>
+
+                    <h3>VIDEO EDITING</h3>
+
+                    <p>
+                        Creating engaging videos through editing,
+                        storytelling, pacing, and visual effects.
+                    </p>
+
+                    <span class="skill-tag">CREATIVE MEDIA</span>
+                </article>
+
+                <article class="skill-card panel reveal">
+                    <div class="skill-card-top">
+                        <span class="skill-key">Q</span>
+                        <span class="skill-number">02</span>
+                        <span class="skill-icon">✳</span>
+                    </div>
+
+                    <h3>MOTION GRAPHICS</h3>
+
+                    <p>
+                        Bringing visual elements to life through
+                        movement, animation, and composition.
+                    </p>
+
+                    <span class="skill-tag">ANIMATION</span>
+                </article>
+
+                <article class="skill-card panel reveal">
+                    <div class="skill-card-top">
+                        <span class="skill-key">E</span>
+                        <span class="skill-number">03</span>
+                        <span class="skill-icon">▧</span>
+                    </div>
+
+                    <h3>GRAPHIC DESIGN</h3>
+
+                    <p>
+                        Developing visual concepts, layouts,
+                        and designs that communicate ideas.
+                    </p>
+
+                    <span class="skill-tag">VISUAL DESIGN</span>
+                </article>
+
+                <article class="skill-card panel reveal">
+                    <div class="skill-card-top">
+                        <span class="skill-key">F</span>
+                        <span class="skill-number">04</span>
+                        <span class="skill-icon">◎</span>
+                    </div>
+
+                    <h3>VIDEOGRAPHY</h3>
+
+                    <p>
+                        Capturing moments and creating visual
+                        stories through camera work and composition.
+                    </p>
+
+                    <span class="skill-tag">PRODUCTION</span>
+                </article>
+
+                <article class="skill-card panel skill-ult reveal">
+                    <div class="skill-card-top">
+                        <span class="skill-key">X</span>
+                        <span class="skill-number">05</span>
+                        <span class="skill-icon">〈/〉</span>
+                    </div>
+
+                    <h3>WEB DEVELOPMENT</h3>
+
+                    <p>
+                        Exploring web technologies and creating
+                        functional websites using code.
+                    </p>
+
+                    <span class="skill-tag">TECHNOLOGY</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= INTERESTS ================= -->
+
+        <section class="content-section interests-section" id="interests">
+
+            <div class="section-heading reveal">
+                <div>
+                    <span class="section-index">04 / PERSONAL INTERESTS</span>
+                    <h2>BEYOND THE <span class="red-text">SCREEN.</span></h2>
+                </div>
+
+                <span class="section-symbol">✳</span>
+            </div>
+
+            <div class="interests-grid">
+
+                <div class="interest-card interest-gaming reveal">
+                    <span class="interest-number">01</span>
+                    <span class="interest-icon">⌖</span>
+                    <h3>GAMING</h3>
+                    <p>Exploring digital worlds and competitive experiences.</p>
+                </div>
+
+                <div class="interest-card interest-photo reveal">
+                    <span class="interest-number">02</span>
+                    <span class="interest-icon">▧</span>
+                    <h3>PHOTOGRAPHY</h3>
+                    <p>Capturing moments through a creative perspective.</p>
+                </div>
+
+                <div class="interest-card interest-code reveal">
+                    <span class="interest-number">03</span>
+                    <span class="interest-icon">〈/〉</span>
+                    <h3>PROGRAMMING</h3>
+                    <p>Learning how technology works, one line at a time.</p>
+                </div>
+
+                <div class="interest-card interest-edit reveal">
+                    <span class="interest-number">04</span>
+                    <span class="interest-icon">◫</span>
+                    <h3>VIDEO EDITING</h3>
+                    <p>Transforming ideas into engaging visual stories.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="content-section contact-section" id="contact">
+
+            <div class="section-heading reveal">
+                <div>
+                    <span class="section-index">05 / COMMUNICATION CHANNEL</span>
+                    <h2>LET'S <span class="red-text">CONNECT.</span></h2>
+                </div>
+
+                <span class="section-symbol">↗</span>
+            </div>
+
+            <div class="contact-panel panel reveal">
+
+                <div class="contact-message">
+                    <span class="small-label">OPEN COMMUNICATION CHANNEL</span>
+
+                    <h3>
+                        HAVE AN IDEA?<br>
+                        <span class="red-text">LET'S MAKE IT HAPPEN.</span>
+                    </h3>
+
+                    <p>
+                        Feel free to reach out through any of my
+                        available communication channels.
+                    </p>
+                </div>
+
+                <div class="contact-links">
+
+                    <a href="mailto:linothirdytorresvestidas@gmail.com"
+                       class="contact-link">
+                        <span>EMAIL</span>
+                        <strong>linothirdytorresvestidas@gmail.com</strong>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <a href="tel:09659420119" class="contact-link">
+                        <span>PHONE</span>
+                        <strong>09659420119</strong>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/lino.vestidas.1"
+                       target="_blank" rel="noopener noreferrer"
+                       class="contact-link">
+                        <span>FACEBOOK</span>
+                        <strong>Lino Vestidas</strong>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <a href="https://www.instagram.com/__333rdy/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="contact-link">
+                        <span>INSTAGRAM</span>
+                        <strong>@__333rdy</strong>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <a href="https://www.youtube.com/@Vetnovel"
+                       target="_blank" rel="noopener noreferrer"
+                       class="contact-link">
+                        <span>YOUTUBE</span>
+                        <strong>@Vetnovel</strong>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+
+        <a href="#home" class="footer-brand">
+            <span class="brand-symbol">V</span>
+            LINO<span class="red-text">//</span>PORTFOLIO
+        </a>
+
+        <p>CREATED BY LINO T. VESTIDAS III</p>
+
+        <a href="login.html" class="footer-exit">
+            RETURN TO LOGIN ↗
+        </a>
+
+    </footer>
+
+</body>
+</html>

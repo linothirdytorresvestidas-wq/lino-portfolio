@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lino T. Vestidas III - Personal Portfolio Login">
+    <title>Login Page // LINO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+    <!-- BACKGROUND LAYERS -->
+    <div class="background-grid"></div>
+    <div class="background-glow"></div>
+    <div class="slashes"><span></span><span></span><span></span></div>
+    <div class="embers">
+        <span style="--x:6%;  --s:5px; --d:14s; --dl:-2s"></span>
+        <span style="--x:14%; --s:3px; --d:10s; --dl:-6s"></span>
+        <span style="--x:23%; --s:6px; --d:17s; --dl:-9s"></span>
+        <span style="--x:31%; --s:4px; --d:12s; --dl:-1s"></span>
+        <span style="--x:42%; --s:3px; --d:9s;  --dl:-4s"></span>
+        <span style="--x:51%; --s:6px; --d:16s; --dl:-11s"></span>
+        <span style="--x:60%; --s:4px; --d:13s; --dl:-7s"></span>
+        <span style="--x:68%; --s:5px; --d:11s; --dl:-3s"></span>
+        <span style="--x:77%; --s:3px; --d:15s; --dl:-12s"></span>
+        <span style="--x:85%; --s:6px; --d:18s; --dl:-5s"></span>
+        <span style="--x:92%; --s:4px; --d:10s; --dl:-8s"></span>
+        <span style="--x:97%; --s:3px; --d:14s; --dl:-10s"></span>
+    </div>
+    <div class="scanline"></div>
+
+    <div class="corner corner-tl"></div>
+    <div class="corner corner-tr"></div>
+    <div class="corner corner-bl"></div>
+    <div class="corner corner-br"></div>
+
+    <!-- Header Section -->
+    <header class="login-topbar">
+        <a href="login.html" class="brand">
+            <span class="brand-symbol">V</span>
+            <span>PERSONAL<span class="red-text">//</span>PORTFOLIO</span>
+        </a>
+
+        <div class="topbar-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+    </header>
+
+    <main class="login-main">
+
+        <!-- LEFT: INTRO -->
+        <section class="login-intro">
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                SECURE ACCESS TERMINAL
+            </div>
+
+            <h1>
+                YOUR NEXT<br>
+                <span class="glitch" data-text="MISSION">MISSION</span><br>
+                STARTS HERE<span class="red-text blink">.</span>
+            </h1>
+
+            <p class="login-description">
+                Welcome to my personal portfolio. Enter your credentials
+                to access my profile, skills, background, and creative work.
+            </p>
+
+            <div class="ability-row">
+                <div class="ability-chip"><b>C</b><span>CREATE</span></div>
+                <div class="ability-chip"><b>Q</b><span>CODE</span></div>
+                <div class="ability-chip"><b>E</b><span>EDIT</span></div>
+                <div class="ability-chip ult"><b>X</b><span>DESIGN</span></div>
+            </div>
+
+            <div class="intro-bottom">
+                <div class="radar"><i></i></div>
+                <span>IDENTITY VERIFICATION REQUIRED</span>
+            </div>
+        </section>
+
+        <!-- Login Form Section -->
+        <section class="login-card panel">
+
+            <div class="card-top">
+                <div>
+                    <span class="small-label">LOGIN FORM</span>
+                    <h2>IDENTIFY YOURSELF<span class="red-text">.</span></h2>
+                </div>
+
+                <div class="card-icon">⌖</div>
+            </div>
+
+            <div class="card-divider"></div>
+
+            <div class="login-welcome">
+                <span class="welcome-number">01 / 03</span>
+                <h3>Welcome to My Website</h3>
+                <p>Please enter your login information.</p>
+            </div>
+
+            <form action="profile.html" method="get" class="login-form">
+
+                <p class="form-note"><span class="req">*</span> REQUIRED FIELDS</p>
+
+                <!-- Username Field -->
+                <div class="form-group">
+                    <label for="username">USERNAME <span class="req">*</span></label>
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">◈</span>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="Enter your username"
+                            autocomplete="username"
+                            aria-describedby="username-error"
+                            required
+                        >
+                        <span class="input-ok">✓</span>
+                    </div>
+
+                    <p class="field-error" id="username-error">
+                        <span>⚠</span> Username is required. Please enter your username.
+                    </p>
+                </div>
+
+                <!-- Password Field -->
+                <div class="form-group">
+                    <label for="password">PASSWORD <span class="req">*</span></label>
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">▣</span>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            aria-describedby="password-error"
+                            required
+                        >
+                        <span class="input-ok">✓</span>
+                    </div>
+
+                    <p class="field-error" id="password-error">
+                        <span>⚠</span> Password is required. Please enter your password.
+                    </p>
+                </div>
+
+                <!-- Login Button -->
+                <button type="submit" class="login-button">
+                    <span>LOGIN // ACCESS PORTFOLIO</span>
+                    <span class="button-arrow">↗</span>
+                </button>
+
+            </form>
+
+            <div class="login-security">
+                <span class="security-icon">◈</span>
+                <span>CONNECTION ENCRYPTED</span>
+                <span class="security-line"></span>
+                <span class="security-version">V.01</span>
+            </div>
+
+            <div class="card-bottom-decoration">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </section>
+
+        <div class="floating-coordinate coordinate-one">
+            <span>COORDINATES</span>
+            <strong>16°43' N</strong>
+        </div>
+
+        <div class="floating-coordinate coordinate-two">
+            <span>LOCATION</span>
+            <strong>BUKIDNON, PH</strong>
+        </div>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="login-footer">
+        <div>
+            <span class="footer-indicator"></span>
+            CREATED BY LINO T. VESTIDAS III
+        </div>
+
+        <div>LABORATORY SESSION 11</div>
+
+        <div>ALL SYSTEMS NORMAL <span class="red-text">///</span></div>
+    </footer>
+
+</body>
+</html>
